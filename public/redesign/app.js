@@ -39,7 +39,7 @@
     b.type = 'button';
     b.className = 'note';
     b.setAttribute('aria-label', 'Tick off: ' + text);
-    b.innerHTML = `<img src="${BASE}assets/note-${color}.webp?v=20261128e" alt="" width="520" height="512"><span class="txt"></span>` +
+    b.innerHTML = `<img src="${BASE}assets/note-${color}.webp?v=20261128f" alt="" width="520" height="512"><span class="txt"></span>` +
       `<svg viewBox="0 0 130 130" aria-hidden="true"><path d="M14 70 L50 108 L118 20" pathLength="1"/></svg><span class="tag"></span>`;
     b.querySelector('.txt').textContent = text;
     b.querySelector('.tag').textContent = tagFor(text);
@@ -188,6 +188,15 @@
 
   /* the rest of the page: each section moves the way its object would */
   gsap.to('.hero .cup', { yPercent: 40, rotation: 24, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+
+  // desk objects drift a little against the scroll
+  const drifters = [...document.querySelectorAll('[data-drift]')].map(el => ({ el, k: +el.dataset.drift, on: false }));
+  const seen = new IntersectionObserver(es => es.forEach(e => { const d = drifters.find(d => d.el === e.target); if (d) d.on = e.isIntersecting; }), { rootMargin: '20% 0px' });
+  drifters.forEach(d => seen.observe(d.el));
+  let tick = false;
+  const drift = () => { tick = false; const mid = innerHeight / 2; for (const d of drifters) if (d.on) { const r = d.el.parentElement.getBoundingClientRect(); d.el.style.translate = `0 ${((r.top + r.height / 2 - mid) * d.k).toFixed(1)}px`; } };
+  addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(drift); } }, { passive: true });
+  drift();
 
   // reveals: a class flips when the thing scrolls in, CSS does the motion (styles.css, "reveals")
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -16% 0px' });
