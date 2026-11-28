@@ -27,6 +27,11 @@
   ];
   const ORDER = phone ? [0, 3, 1, 4, 2, 5] : [0, 3, 5, 1, 7, 2, 4, 6, 8];
   const COLORS = ['yellow', 'pink', 'blue'];
+  // what the little tag says while a note is being done
+  const TAGS = { 'fix the checkout': 'on it', 'new photos for the site': 'picking the good ones', 'Instagram ad for Saturday': 'ready by Friday',
+    'why did sales drop??': 'reading the numbers', 'what is GA4': 'explaining, slowly', 'update opening hours': 'two minutes',
+    'answer the reviews': 'being polite', 'try that AI thing': 'a person is checking', 'newsletter (late)': 'sorry, sending', 'one more thing': 'of course' };
+  const tagFor = t => TAGS[t] || (/coffee|espresso|latte/i.test(t) ? 'finally, a real task' : /\bai\b|chatgpt/i.test(t) ? 'a person will check' : 'working on this one');
   let done = 0, userTurn = 0;
 
   function makeNote(text, color) {
@@ -35,8 +40,9 @@
     b.className = 'note';
     b.setAttribute('aria-label', 'Tick off: ' + text);
     b.innerHTML = `<img src="${BASE}assets/note-${color}.webp" alt="" width="520" height="512"><span class="txt"></span>` +
-      `<svg viewBox="0 0 130 130" aria-hidden="true"><path d="M14 70 L50 108 L118 20" pathLength="1"/></svg><span class="tag">working on this one</span>`;
+      `<svg viewBox="0 0 130 130" aria-hidden="true"><path d="M14 70 L50 108 L118 20" pathLength="1"/></svg><span class="tag"></span>`;
     b.querySelector('.txt').textContent = text;
+    b.querySelector('.tag').textContent = tagFor(text);
     b.addEventListener('click', () => clear(b));
     return b;
   }
@@ -63,7 +69,7 @@
       .to(note, { scale: 1.12, rotation: 0, y: '-=12', duration: .16, ease: 'power2.out' })
       .to(tag, { opacity: 1, duration: .1 }, 0)
       .to(note.querySelector('path'), { strokeDashoffset: 0, duration: .18, ease: 'power2.in' }, .14)
-      .to(tag, { opacity: 0, duration: .1 }, .34)
+      .to(tag, { opacity: 0, duration: .1 }, .78)
       .add(() => {
         const a = note.getBoundingClientRect(), s = stack.getBoundingClientRect();
         gsap.to(note, {
@@ -72,7 +78,7 @@
           scale: .6, rotation: done % 2 ? 5 : -6, duration: .55, ease: 'power3.inOut',
           onComplete: () => settle(note),
         });
-      }, .36);
+      }, .8);
   }
 
   function drop(note, left, top, rot, delay) {
@@ -95,15 +101,24 @@
     return n;
   });
 
+  // the owner always remembers one more thing
+  let more = false;
+  const oneMore = () => {
+    if (more || document.hidden) return; more = true;
+    const n = makeNote('one more thing', 'pink');
+    drop(n, phone ? 30 : 40, phone ? 30 : 18, 4, 0);
+    gsap.delayedCall(1.6, () => clear(n));
+  };
+
   // one at a time
   if (!reduce) {
     let k = 0;
     const next = () => {
       if (document.hidden) return gsap.delayedCall(1, next);
       while (k < ORDER.length && pile[ORDER[k]].dataset.state) k++;
-      if (k >= ORDER.length) return;
+      if (k >= ORDER.length) return gsap.delayedCall(5, oneMore);
       clear(pile[ORDER[k++]]);
-      gsap.delayedCall(Math.max(.55, 1.05 - k * .06), next);
+      gsap.delayedCall(Math.max(.8, 1.15 - k * .05), next);
     };
     gsap.delayedCall(.5 + set.length * .2 + .7, next);
   }
@@ -138,6 +153,35 @@
       else status.textContent = 'That did not go through. Write to hello@atrum.dev.';
     } catch (err) { status.textContent = 'That did not go through. Write to hello@atrum.dev.'; }
     btn.disabled = false;
+  });
+
+  // small things
+  const title = document.title;
+  document.addEventListener('visibilitychange', () => { document.title = document.hidden ? 'Your list is waiting. Atrum' : title; });
+
+  const stamp = document.querySelector('.stamp');
+  if (stamp) stamp.addEventListener('click', () => {                 // stamp it again
+    stamp.style.setProperty('--a', (Math.random() * 26 - 13).toFixed(1) + 'deg');
+    stamp.classList.remove('seen'); void stamp.offsetWidth; stamp.classList.add('seen');
+  });
+
+  const cup = document.querySelector('.hero .cup');
+  let rings = 0;
+  if (cup) cup.addEventListener('click', () => {                     // coffee rings, then a telling-off
+    rings += 1;
+    if (!reduce) gsap.fromTo(cup, { rotation: '-=0' }, { keyframes: [{ rotation: '-=9', duration: .09 }, { rotation: '+=16', duration: .12 }, { rotation: '-=7', duration: .14 }], ease: 'power1.inOut' });
+    const hero = document.getElementById('top'), c = cup.getBoundingClientRect(), h = hero.getBoundingClientRect();
+    if (rings <= 3) {
+      const r = document.createElement('span');
+      r.className = 'ring';
+      const size = c.width * .5;
+      r.style.cssText = `width:${size}px;height:${size}px;left:${c.left - h.left + c.width * .12 - rings * size * .42}px;top:${c.top - h.top + c.height * .3 + (rings % 2) * size * .3}px;rotate:${rings * 70}deg`;
+      hero.appendChild(r);
+    } else if (!hero.querySelector('.enough')) {
+      const s = document.createElement('span');
+      s.className = 'enough'; s.textContent = 'enough coffee for today';
+      hero.appendChild(s);
+    }
   });
 
   if (reduce) return;
