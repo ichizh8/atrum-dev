@@ -5,28 +5,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atrum. The digital team for small businesses that don't have one</title>
-<meta name="description" content="Website, marketing and AI tools for a flat monthly fee. Every month we tell you what the numbers say and what to do next.">
+<meta name="description" content="Website, marketing and AI tools for a flat monthly fee. Every month you know what to do next.">
 <meta name="theme-color" content="#1F36F0">
 <meta name="csrf-token" content="{{ csrf_token() }}">
 <meta property="og:title" content="Atrum. The digital team for small businesses that don't have one">
-<meta property="og:description" content="Website, marketing and AI tools for a flat monthly fee. Every month we tell you what the numbers say and what to do next.">
+<meta property="og:description" content="Website, marketing and AI tools for a flat monthly fee. Every month you know what to do next.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Atrum">
-<meta property="og:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261128j">
+<meta property="og:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261128k">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Atrum. The digital team for small businesses that don't have one.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Atrum. The digital team for small businesses that don't have one">
-<meta name="twitter:description" content="Website, marketing and AI tools for a flat monthly fee. Every month we tell you what the numbers say and what to do next.">
-<meta name="twitter:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261128j">
+<meta name="twitter:description" content="Website, marketing and AI tools for a flat monthly fee. Every month you know what to do next.">
+<meta name="twitter:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261128k">
 <meta property="og:url" content="https://atrum.dev/">
 <link rel="canonical" href="https://atrum.dev/">
 <link rel="icon" href="/favicon.ico?v=2026-05-05" sizes="any">
 <link rel="icon" href="/favicon.svg?v=2026-05-05" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2026-05-05">
 <link rel="preload" href="{{ asset('redesign/fonts/fraunces.woff2') }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261128j">
+<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261128k">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,7 +51,7 @@
 
   <div class="hero-foot">
     <div class="pitch">
-      <p class="sub">Website, marketing and AI tools for a flat monthly fee. Every month we tell you what the numbers say and what to do next.</p>
+      <p class="sub">Website, marketing and AI tools for a flat monthly fee. Every month you know what to do next.</p>
       <a class="btn" href="#book">Book a 20-minute call</a>
     </div>
 
@@ -69,12 +69,12 @@
       <p><output id="count">0</output><span>off the list.<br>One at a time, checked by a person.</span></p>
     </div>
   </div>
-  <img class="prop cup" src="{{ asset('redesign/assets/cup.webp') }}?v=20261128j" alt="" width="428" height="405" loading="lazy">
+  <img class="prop cup" src="{{ asset('redesign/assets/cup.webp') }}?v=20261128k" alt="" width="428" height="405" loading="lazy">
 </section>
 
 <section class="get" id="get">
-  <img class="deco d-swatches" data-drift=".10" src="{{ asset('redesign/assets/swatches.webp') }}?v=20261128j" alt="" loading="lazy">
-  <img class="deco d-tape" data-drift="-.07" src="{{ asset('redesign/assets/tape.webp') }}?v=20261128j" alt="" loading="lazy">
+  <img class="deco d-swatches" data-drift=".10" src="{{ asset('redesign/assets/swatches.webp') }}?v=20261128k" alt="" loading="lazy">
+  <img class="deco d-tape" data-drift="-.07" src="{{ asset('redesign/assets/tape.webp') }}?v=20261128k" alt="" loading="lazy">
   <h2>What you get each month</h2>
   <ul class="rows">
     <li>
@@ -86,11 +86,11 @@
       <span class="chip pink" style="--r:5deg">the small stuff</span>
     </li>
     <li>
-      <p>Someone to ask. We explain how things work and which tools are worth paying for.</p>
+      <p>You always have someone to ask. We explain how things work and which tools are worth paying for.</p>
       <span class="chip blue" style="--r:-4deg">someone to ask</span>
     </li>
     <li>
-      <p>A monthly letter: what the numbers say, what to decide, what we already fixed.</p>
+      <p>A monthly letter: what we see, what we would try next, what we already fixed.</p>
       <span class="chip yellow" style="--r:4deg">one page</span>
     </li>
   </ul>
@@ -100,60 +100,60 @@
 <section class="letter-sec" id="letter">
   <div class="letter-copy">
     <h2>The monthly letter</h2>
-    <p class="lead">One page, once a month, in plain words.</p>
+    <p class="lead">One page, once a month, in plain words. Some of it comes from your numbers, some from what we have seen work elsewhere. Each idea is a guess worth testing, and we say so.</p>
     <p class="fine ink">This one is a sample. The business and the numbers are made up.</p>
   </div>
   <div class="desk">
-    <img class="envelope" src="{{ asset('redesign/assets/envelope.webp') }}?v=20261128j" alt="" width="803" height="602" loading="lazy">
+    <img class="envelope" src="{{ asset('redesign/assets/envelope.webp') }}?v=20261128k" alt="" width="803" height="602" loading="lazy">
     <article class="sheet" aria-label="Sample monthly letter">
       <div class="sheet-body">
         <p class="meta"><span>Monthly letter, November</span><span>Sample</span></p>
         <p>Good morning. Here is your month.</p>
         <h3>What the numbers say</h3>
         <p><span class="big">41<svg class="ink-mark" viewBox="0 0 126 96" aria-hidden="true"><path pathLength="1" d="M92 14C62 2 18 9 10 42c-7 31 30 48 64 43 31-5 48-26 41-50C108 14 72 7 48 14"/></svg></span> enquiries. Last month: 29. Most came from the Saturday ad.</p>
-        <h3>What to decide</h3>
-        <p>Keep the ad through December? <span class="rel">We say yes.<svg class="ink-mark under" viewBox="0 0 108 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8c20-5 44-5 62-2 14 2 28 0 40-3"/></svg></span></p>
+        <h3>What we would try</h3>
+        <p>Keep the ad through December. <span class="rel">Our guess: it pays for itself.<svg class="ink-mark under" viewBox="0 0 108 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8c20-5 44-5 62-2 14 2 28 0 40-3"/></svg></span> We will check in January.</p>
         <h3>What we already fixed</h3>
         <p class="ticked"><svg class="ink-mark tick" viewBox="0 0 26 26" aria-hidden="true"><path pathLength="1" d="M3 14l7 8L23 3"/></svg>Booking form on phones</p>
         <p class="ticked"><svg class="ink-mark tick" viewBox="0 0 26 26" aria-hidden="true"><path pathLength="1" d="M3 14l7 8L23 3"/></svg>Opening hours on Google</p>
         <p class="sig">Your team at Atrum</p>
       </div>
     </article>
-    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261128j" alt="" width="260" height="339" loading="lazy">
-    <img class="pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261128j" alt="" width="411" height="809" loading="lazy">
+    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261128k" alt="" width="260" height="339" loading="lazy">
+    <img class="pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261128k" alt="" width="411" height="809" loading="lazy">
   </div>
 </section>
 
 <section class="ai" id="ai">
-  <img class="deco d-stamper" data-drift=".09" src="{{ asset('redesign/assets/stamper.webp') }}?v=20261128j" alt="" loading="lazy">
+  <img class="deco d-stamper" data-drift=".09" src="{{ asset('redesign/assets/stamper.webp') }}?v=20261128k" alt="" loading="lazy">
   <h2 class="sr">How we use AI</h2>
   <p class="quote">We use AI in everything we do. <span class="nowrap-lg">A person checks every result</span> before it reaches you.</p>
   <div class="stamp" aria-hidden="true">checked<br>by a person</div>
   <ul class="ai-list">
     <li><h3>AI for your own team</h3><p>We pick the tools that fit your business, set them up and show your people how to use them.</p></li>
-    <li><h3>Your numbers, every month</h3><p>AI gathers the data. A person reads it and writes your letter.</p></li>
+    <li><h3>Your letter, every month</h3><p>AI gathers the numbers. A person reads them, adds what we know and writes it.</p></li>
     <li><h3>An assistant on your site</h3><p>A chat on your own site that answers the questions your customers ask most, at any hour. Paid add-on.</p></li>
   </ul>
 </section>
 
 <section class="who" id="who">
-  <img class="deco d-crayons" data-drift="-.08" src="{{ asset('redesign/assets/crayons.webp') }}?v=20261128j" alt="" loading="lazy">
-  <img class="deco d-plant" data-drift=".10" src="{{ asset('redesign/assets/plant.webp') }}?v=20261128j" alt="" loading="lazy">
+  <img class="deco d-crayons" data-drift="-.08" src="{{ asset('redesign/assets/crayons.webp') }}?v=20261128k" alt="" loading="lazy">
+  <img class="deco d-plant" data-drift=".10" src="{{ asset('redesign/assets/plant.webp') }}?v=20261128k" alt="" loading="lazy">
   <h2>Who we work with</h2>
   <p class="lead">Small businesses in the United States and Switzerland with no marketer and no IT person on staff.</p>
   <p class="list">
-    Stores <img src="{{ asset('redesign/assets/glasses.webp') }}?v=20261128j" alt="" class="in g" loading="lazy" width="682" height="239">
-    schools <img src="{{ asset('redesign/assets/blocks.webp') }}?v=20261128j" alt="" class="in b" loading="lazy" width="387" height="412">
-    studios <img src="{{ asset('redesign/assets/shoe.webp') }}?v=20261128j" alt="" class="in s" loading="lazy" width="221" height="886">
-    cafes <img src="{{ asset('redesign/assets/cup.webp') }}?v=20261128j" alt="" class="in c" loading="lazy" width="506" height="524">
-    service companies <img src="{{ asset('redesign/assets/leaf.webp') }}?v=20261128j" alt="" class="in l" loading="lazy" width="600" height="682">
+    Stores <img src="{{ asset('redesign/assets/glasses.webp') }}?v=20261128k" alt="" class="in g" loading="lazy" width="682" height="239">
+    schools <img src="{{ asset('redesign/assets/blocks.webp') }}?v=20261128k" alt="" class="in b" loading="lazy" width="387" height="412">
+    studios <img src="{{ asset('redesign/assets/shoe.webp') }}?v=20261128k" alt="" class="in s" loading="lazy" width="221" height="886">
+    cafes <img src="{{ asset('redesign/assets/cup.webp') }}?v=20261128k" alt="" class="in c" loading="lazy" width="506" height="524">
+    service companies <img src="{{ asset('redesign/assets/leaf.webp') }}?v=20261128k" alt="" class="in l" loading="lazy" width="600" height="682">
   </p>
   <p class="team">We are five people with a background in marketing, brand and product. We have worked with AI since 2021. There is always a person responsible for the result.</p>
 </section>
 
 <section class="pricing" id="pricing">
-  <img class="deco d-tag" data-drift=".08" src="{{ asset('redesign/assets/tag.webp') }}?v=20261128j" alt="" loading="lazy">
-  <img class="deco d-scissors" data-drift="-.10" src="{{ asset('redesign/assets/scissors.webp') }}?v=20261128j" alt="" loading="lazy">
+  <img class="deco d-tag" data-drift=".08" src="{{ asset('redesign/assets/tag.webp') }}?v=20261128k" alt="" loading="lazy">
+  <img class="deco d-scissors" data-drift="-.10" src="{{ asset('redesign/assets/scissors.webp') }}?v=20261128k" alt="" loading="lazy">
   <h2>Pricing</h2>
   <p class="lead">A flat monthly fee. We do not count hours.</p>
   <ul class="included">
@@ -167,7 +167,7 @@
 </section>
 
 <section class="book" id="book">
-  <img class="deco d-pins" data-drift=".07" src="{{ asset('redesign/assets/pins.webp') }}?v=20261128j" alt="" loading="lazy">
+  <img class="deco d-pins" data-drift=".07" src="{{ asset('redesign/assets/pins.webp') }}?v=20261128k" alt="" loading="lazy">
   <h2>Bring your list.</h2>
   <p class="lead">Twenty minutes. Tell us what is on it and we will say what we would do first.</p>
   <form class="contact @if (session('contact_sent')) sent @endif" id="contact" method="post" action="{{ route('contact.store') }}">
@@ -180,7 +180,7 @@
     <p class="fine">By sending this you agree to our <a href="{{ route('privacy-policy') }}">privacy policy</a>.</p>
     <p class="form-status" role="status" aria-live="polite">@if (session('contact_sent'))Got it. We will write back to set up the call.@endif @error('client_name'){{ $message }}@enderror @error('client_email'){{ $message }}@enderror</p>
   </form>
-  <img class="prop glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261128j" alt="" width="682" height="239" loading="lazy">
+  <img class="prop glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261128k" alt="" width="682" height="239" loading="lazy">
 </section>
 
 </main>
@@ -193,6 +193,6 @@
 
 <script src="{{ asset('redesign/vendor/gsap.min.js') }}" defer></script>
 <script src="{{ asset('redesign/vendor/ScrollTrigger.min.js') }}" defer></script>
-<script src="{{ asset('redesign/app.js') }}?v=20261128j" defer></script>
+<script src="{{ asset('redesign/app.js') }}?v=20261128k" defer></script>
 </body>
 </html>
