@@ -17,7 +17,7 @@
 <link rel="icon" href="/favicon.svg?v=2026-05-05" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2026-05-05">
 <link rel="preload" href="{{ asset('redesign/fonts/fraunces.woff2') }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261128b">
+<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261128c">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -176,6 +176,6 @@
 
 <script src="{{ asset('redesign/vendor/gsap.min.js') }}" defer></script>
 <script src="{{ asset('redesign/vendor/ScrollTrigger.min.js') }}" defer></script>
-<script src="{{ asset('redesign/app.js') }}?v=20261128b" defer></script>
+<script src="{{ asset('redesign/app.js') }}?v=20261128c" defer></script>
 </body>
 </html>
