@@ -17,7 +17,7 @@
 <link rel="icon" href="/favicon.svg?v=2026-05-05" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2026-05-05">
 <link rel="preload" href="{{ asset('redesign/fonts/fraunces.woff2') }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261128g">
+<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261128h">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -52,7 +52,7 @@
         <input id="task" name="task" type="text" maxlength="34" placeholder="fix the contact form" enterkeyhint="done">
         <button class="btn btn-ink" type="submit">Stick it on</button>
       </div>
-      <p class="fine">Stays in your browser. Bring it to the call.</p>
+      <p class="fine">Only you see it. Bring it to the call.</p>
     </form>
 
     <div class="tray" aria-live="polite">
@@ -60,12 +60,12 @@
       <p><output id="count">0</output><span>off the list.<br>One at a time, checked by a person.</span></p>
     </div>
   </div>
-  <img class="prop cup" src="{{ asset('redesign/assets/cup.webp') }}?v=20261128g" alt="" width="428" height="405" loading="lazy">
+  <img class="prop cup" src="{{ asset('redesign/assets/cup.webp') }}?v=20261128h" alt="" width="428" height="405" loading="lazy">
 </section>
 
 <section class="get" id="get">
-  <img class="deco d-swatches" data-drift=".10" src="{{ asset('redesign/assets/swatches.webp') }}?v=20261128g" alt="" loading="lazy">
-  <img class="deco d-tape" data-drift="-.07" src="{{ asset('redesign/assets/tape.webp') }}?v=20261128g" alt="" loading="lazy">
+  <img class="deco d-swatches" data-drift=".10" src="{{ asset('redesign/assets/swatches.webp') }}?v=20261128h" alt="" loading="lazy">
+  <img class="deco d-tape" data-drift="-.07" src="{{ asset('redesign/assets/tape.webp') }}?v=20261128h" alt="" loading="lazy">
   <h2>What you get each month</h2>
   <ul class="rows">
     <li>
@@ -73,7 +73,7 @@
       <span class="chip yellow" style="--r:-6deg">the site</span>
     </li>
     <li>
-      <p>The things around it. Design, social ads, analytics.</p>
+      <p>The small jobs around it. A bit of design, an ad on social media, a look at your numbers.</p>
       <span class="chip pink" style="--r:5deg">the small stuff</span>
     </li>
     <li>
@@ -85,17 +85,17 @@
       <span class="chip yellow" style="--r:4deg">one page</span>
     </li>
   </ul>
-  <p class="rule">One task at a time. Queue as many as you like.</p>
+  <p class="rule">We work on one task at a time. Your queue can be as long as you like.</p>
 </section>
 
 <section class="letter-sec" id="letter">
   <div class="letter-copy">
     <h2>The monthly letter</h2>
-    <p class="lead">Every month you get one page. What the numbers say, what to decide and what we already fixed.</p>
+    <p class="lead">One page, once a month, in plain words.</p>
     <p class="fine ink">This one is a sample. The business and the numbers are made up.</p>
   </div>
   <div class="desk">
-    <img class="envelope" src="{{ asset('redesign/assets/envelope.webp') }}?v=20261128g" alt="" width="803" height="602" loading="lazy">
+    <img class="envelope" src="{{ asset('redesign/assets/envelope.webp') }}?v=20261128h" alt="" width="803" height="602" loading="lazy">
     <article class="sheet" aria-label="Sample monthly letter">
       <div class="sheet-body">
         <p class="meta"><span>Monthly letter, November</span><span>Sample</span></p>
@@ -110,57 +110,57 @@
         <p class="sig">Your team at Atrum</p>
       </div>
     </article>
-    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261128g" alt="" width="260" height="339" loading="lazy">
-    <img class="pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261128g" alt="" width="411" height="809" loading="lazy">
+    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261128h" alt="" width="260" height="339" loading="lazy">
+    <img class="pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261128h" alt="" width="411" height="809" loading="lazy">
   </div>
 </section>
 
 <section class="ai" id="ai">
-  <img class="deco d-stamper" data-drift=".09" src="{{ asset('redesign/assets/stamper.webp') }}?v=20261128g" alt="" loading="lazy">
+  <img class="deco d-stamper" data-drift=".09" src="{{ asset('redesign/assets/stamper.webp') }}?v=20261128h" alt="" loading="lazy">
   <h2 class="sr">How we use AI</h2>
   <p class="quote">We use AI in everything we do. <span class="nowrap-lg">A person checks every result</span> before it reaches you.</p>
   <div class="stamp" aria-hidden="true">checked<br>by a person</div>
   <ul class="ai-list">
     <li><h3>AI for your own team</h3><p>We pick the tools that fit your business, set them up and show your people how to use them.</p></li>
     <li><h3>Your numbers, every month</h3><p>AI gathers the data. A person reads it and writes your letter.</p></li>
-    <li><h3>What AI says about you</h3><p>Every quarter we ask ChatGPT and other assistants about your business. Where they get it wrong, we fix your site.</p></li>
-    <li><h3>An assistant on your site</h3><p>It answers parents asking about enrolment, or helps a customer find the right frames. Paid add-on.</p></li>
+    <li><h3>What AI says about you</h3><p>Every quarter we ask ChatGPT and other AI assistants about your business. If the answer is wrong, or you are not in it, we change your site until it is right.</p></li>
+    <li><h3>An assistant on your site</h3><p>A chat on your own site that answers the questions your customers ask most, at any hour. Paid add-on.</p></li>
   </ul>
 </section>
 
 <section class="who" id="who">
-  <img class="deco d-crayons" data-drift="-.08" src="{{ asset('redesign/assets/crayons.webp') }}?v=20261128g" alt="" loading="lazy">
-  <img class="deco d-plant" data-drift=".10" src="{{ asset('redesign/assets/plant.webp') }}?v=20261128g" alt="" loading="lazy">
+  <img class="deco d-crayons" data-drift="-.08" src="{{ asset('redesign/assets/crayons.webp') }}?v=20261128h" alt="" loading="lazy">
+  <img class="deco d-plant" data-drift=".10" src="{{ asset('redesign/assets/plant.webp') }}?v=20261128h" alt="" loading="lazy">
   <h2>Who we work with</h2>
   <p class="lead">Small businesses in the United States and Switzerland with no marketer and no IT person on staff.</p>
   <p class="list">
-    Stores <img src="{{ asset('redesign/assets/glasses.webp') }}?v=20261128g" alt="" class="in g" loading="lazy" width="682" height="239">
-    schools <img src="{{ asset('redesign/assets/blocks.webp') }}?v=20261128g" alt="" class="in b" loading="lazy" width="387" height="412">
-    studios <img src="{{ asset('redesign/assets/shoe.webp') }}?v=20261128g" alt="" class="in s" loading="lazy" width="221" height="886">
-    cafes <img src="{{ asset('redesign/assets/cup.webp') }}?v=20261128g" alt="" class="in c" loading="lazy" width="506" height="524">
-    service companies <img src="{{ asset('redesign/assets/leaf.webp') }}?v=20261128g" alt="" class="in l" loading="lazy" width="600" height="682">
+    Stores <img src="{{ asset('redesign/assets/glasses.webp') }}?v=20261128h" alt="" class="in g" loading="lazy" width="682" height="239">
+    schools <img src="{{ asset('redesign/assets/blocks.webp') }}?v=20261128h" alt="" class="in b" loading="lazy" width="387" height="412">
+    studios <img src="{{ asset('redesign/assets/shoe.webp') }}?v=20261128h" alt="" class="in s" loading="lazy" width="221" height="886">
+    cafes <img src="{{ asset('redesign/assets/cup.webp') }}?v=20261128h" alt="" class="in c" loading="lazy" width="506" height="524">
+    service companies <img src="{{ asset('redesign/assets/leaf.webp') }}?v=20261128h" alt="" class="in l" loading="lazy" width="600" height="682">
   </p>
-  <p class="team">Five people. Marketing, brand and product. Working with AI since 2021. A person answers for every result.</p>
+  <p class="team">We are five people with a background in marketing, brand and product. We have worked with AI since 2021. There is always a person responsible for the result.</p>
 </section>
 
 <section class="pricing" id="pricing">
-  <img class="deco d-tag" data-drift=".08" src="{{ asset('redesign/assets/tag.webp') }}?v=20261128g" alt="" loading="lazy">
-  <img class="deco d-scissors" data-drift="-.10" src="{{ asset('redesign/assets/scissors.webp') }}?v=20261128g" alt="" loading="lazy">
+  <img class="deco d-tag" data-drift=".08" src="{{ asset('redesign/assets/tag.webp') }}?v=20261128h" alt="" loading="lazy">
+  <img class="deco d-scissors" data-drift="-.10" src="{{ asset('redesign/assets/scissors.webp') }}?v=20261128h" alt="" loading="lazy">
   <h2>Pricing</h2>
-  <p class="lead">A flat monthly fee. The price is fixed for the month and does not depend on hours.</p>
+  <p class="lead">A flat monthly fee. We do not count hours.</p>
   <ul class="included">
     <li>One active task at a time. No limit on the queue.</li>
     <li>Your site looked after, small jobs included.</li>
     <li>The monthly letter with findings and next steps.</li>
-    <li>AI tools chosen, set up and taught to your team.</li>
+    <li>AI tools chosen and set up, and your team shown how to use them.</li>
     <li>A quarterly check of what AI assistants say about your business.</li>
-    <li>The assistant on your site is a paid add-on.</li>
+    <li>The assistant on your site costs extra.</li>
   </ul>
   <p class="team">Two plans. Ask for the prices on the call.</p>
 </section>
 
 <section class="book" id="book">
-  <img class="deco d-pins" data-drift=".07" src="{{ asset('redesign/assets/pins.webp') }}?v=20261128g" alt="" loading="lazy">
+  <img class="deco d-pins" data-drift=".07" src="{{ asset('redesign/assets/pins.webp') }}?v=20261128h" alt="" loading="lazy">
   <h2>Bring your list.</h2>
   <p class="lead">Twenty minutes. Tell us what is on it and we will say what we would do first.</p>
   <form class="contact @if (session('contact_sent')) sent @endif" id="contact" method="post" action="{{ route('contact.store') }}">
@@ -173,7 +173,7 @@
     <p class="fine">By sending this you agree to our <a href="{{ route('privacy-policy') }}">privacy policy</a>.</p>
     <p class="form-status" role="status" aria-live="polite">@if (session('contact_sent'))Got it. We will write back to set up the call.@endif @error('client_name'){{ $message }}@enderror @error('client_email'){{ $message }}@enderror</p>
   </form>
-  <img class="prop glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261128g" alt="" width="682" height="239" loading="lazy">
+  <img class="prop glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261128h" alt="" width="682" height="239" loading="lazy">
 </section>
 
 </main>
@@ -186,6 +186,6 @@
 
 <script src="{{ asset('redesign/vendor/gsap.min.js') }}" defer></script>
 <script src="{{ asset('redesign/vendor/ScrollTrigger.min.js') }}" defer></script>
-<script src="{{ asset('redesign/app.js') }}?v=20261128g" defer></script>
+<script src="{{ asset('redesign/app.js') }}?v=20261128h" defer></script>
 </body>
 </html>
