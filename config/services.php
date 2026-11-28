@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    // Where contact form notifications go. Empty means requests are only stored (see MoonShine admin).
+    'contact' => [
+        'notify_to' => env('CONTACT_NOTIFY_TO'),
+    ],
+
 ];

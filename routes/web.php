@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Pages\ContactController;
 use App\Http\Controllers\Pages\PageController;
 use App\Http\Controllers\Pages\TestPageController;
 use Illuminate\Support\Facades\Route;
@@ -7,6 +8,7 @@ use Illuminate\Support\Facades\Route;
 Route::middleware(['web'])->group(function () {
     Route::get('/', [PageController::class, 'home'])->name('home');
     Route::get('/privacy-policy', [PageController::class, 'privacyPolicy'])->name('privacy-policy');
+    Route::post('/contact', [ContactController::class, 'store'])->middleware('throttle:6,1')->name('contact.store');
 });
 
 // Route::group(['prefix' => 'test-page'], function () {
