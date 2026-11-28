@@ -11,13 +11,22 @@
 <meta property="og:title" content="Atrum. The digital team for small businesses that don't have one">
 <meta property="og:description" content="Website, marketing and AI tools for a flat monthly fee. Every month we tell you what the numbers say and what to do next.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Atrum">
+<meta property="og:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261128i">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Atrum. The digital team for small businesses that don't have one.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Atrum. The digital team for small businesses that don't have one">
+<meta name="twitter:description" content="Website, marketing and AI tools for a flat monthly fee. Every month we tell you what the numbers say and what to do next.">
+<meta name="twitter:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261128i">
 <meta property="og:url" content="https://atrum.dev/">
 <link rel="canonical" href="https://atrum.dev/">
 <link rel="icon" href="/favicon.ico?v=2026-05-05" sizes="any">
 <link rel="icon" href="/favicon.svg?v=2026-05-05" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2026-05-05">
 <link rel="preload" href="{{ asset('redesign/fonts/fraunces.woff2') }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261128h">
+<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261128i">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -60,12 +69,12 @@
       <p><output id="count">0</output><span>off the list.<br>One at a time, checked by a person.</span></p>
     </div>
   </div>
-  <img class="prop cup" src="{{ asset('redesign/assets/cup.webp') }}?v=20261128h" alt="" width="428" height="405" loading="lazy">
+  <img class="prop cup" src="{{ asset('redesign/assets/cup.webp') }}?v=20261128i" alt="" width="428" height="405" loading="lazy">
 </section>
 
 <section class="get" id="get">
-  <img class="deco d-swatches" data-drift=".10" src="{{ asset('redesign/assets/swatches.webp') }}?v=20261128h" alt="" loading="lazy">
-  <img class="deco d-tape" data-drift="-.07" src="{{ asset('redesign/assets/tape.webp') }}?v=20261128h" alt="" loading="lazy">
+  <img class="deco d-swatches" data-drift=".10" src="{{ asset('redesign/assets/swatches.webp') }}?v=20261128i" alt="" loading="lazy">
+  <img class="deco d-tape" data-drift="-.07" src="{{ asset('redesign/assets/tape.webp') }}?v=20261128i" alt="" loading="lazy">
   <h2>What you get each month</h2>
   <ul class="rows">
     <li>
@@ -95,7 +104,7 @@
     <p class="fine ink">This one is a sample. The business and the numbers are made up.</p>
   </div>
   <div class="desk">
-    <img class="envelope" src="{{ asset('redesign/assets/envelope.webp') }}?v=20261128h" alt="" width="803" height="602" loading="lazy">
+    <img class="envelope" src="{{ asset('redesign/assets/envelope.webp') }}?v=20261128i" alt="" width="803" height="602" loading="lazy">
     <article class="sheet" aria-label="Sample monthly letter">
       <div class="sheet-body">
         <p class="meta"><span>Monthly letter, November</span><span>Sample</span></p>
@@ -110,13 +119,13 @@
         <p class="sig">Your team at Atrum</p>
       </div>
     </article>
-    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261128h" alt="" width="260" height="339" loading="lazy">
-    <img class="pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261128h" alt="" width="411" height="809" loading="lazy">
+    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261128i" alt="" width="260" height="339" loading="lazy">
+    <img class="pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261128i" alt="" width="411" height="809" loading="lazy">
   </div>
 </section>
 
 <section class="ai" id="ai">
-  <img class="deco d-stamper" data-drift=".09" src="{{ asset('redesign/assets/stamper.webp') }}?v=20261128h" alt="" loading="lazy">
+  <img class="deco d-stamper" data-drift=".09" src="{{ asset('redesign/assets/stamper.webp') }}?v=20261128i" alt="" loading="lazy">
   <h2 class="sr">How we use AI</h2>
   <p class="quote">We use AI in everything we do. <span class="nowrap-lg">A person checks every result</span> before it reaches you.</p>
   <div class="stamp" aria-hidden="true">checked<br>by a person</div>
@@ -129,23 +138,23 @@
 </section>
 
 <section class="who" id="who">
-  <img class="deco d-crayons" data-drift="-.08" src="{{ asset('redesign/assets/crayons.webp') }}?v=20261128h" alt="" loading="lazy">
-  <img class="deco d-plant" data-drift=".10" src="{{ asset('redesign/assets/plant.webp') }}?v=20261128h" alt="" loading="lazy">
+  <img class="deco d-crayons" data-drift="-.08" src="{{ asset('redesign/assets/crayons.webp') }}?v=20261128i" alt="" loading="lazy">
+  <img class="deco d-plant" data-drift=".10" src="{{ asset('redesign/assets/plant.webp') }}?v=20261128i" alt="" loading="lazy">
   <h2>Who we work with</h2>
   <p class="lead">Small businesses in the United States and Switzerland with no marketer and no IT person on staff.</p>
   <p class="list">
-    Stores <img src="{{ asset('redesign/assets/glasses.webp') }}?v=20261128h" alt="" class="in g" loading="lazy" width="682" height="239">
-    schools <img src="{{ asset('redesign/assets/blocks.webp') }}?v=20261128h" alt="" class="in b" loading="lazy" width="387" height="412">
-    studios <img src="{{ asset('redesign/assets/shoe.webp') }}?v=20261128h" alt="" class="in s" loading="lazy" width="221" height="886">
-    cafes <img src="{{ asset('redesign/assets/cup.webp') }}?v=20261128h" alt="" class="in c" loading="lazy" width="506" height="524">
-    service companies <img src="{{ asset('redesign/assets/leaf.webp') }}?v=20261128h" alt="" class="in l" loading="lazy" width="600" height="682">
+    Stores <img src="{{ asset('redesign/assets/glasses.webp') }}?v=20261128i" alt="" class="in g" loading="lazy" width="682" height="239">
+    schools <img src="{{ asset('redesign/assets/blocks.webp') }}?v=20261128i" alt="" class="in b" loading="lazy" width="387" height="412">
+    studios <img src="{{ asset('redesign/assets/shoe.webp') }}?v=20261128i" alt="" class="in s" loading="lazy" width="221" height="886">
+    cafes <img src="{{ asset('redesign/assets/cup.webp') }}?v=20261128i" alt="" class="in c" loading="lazy" width="506" height="524">
+    service companies <img src="{{ asset('redesign/assets/leaf.webp') }}?v=20261128i" alt="" class="in l" loading="lazy" width="600" height="682">
   </p>
   <p class="team">We are five people with a background in marketing, brand and product. We have worked with AI since 2021. There is always a person responsible for the result.</p>
 </section>
 
 <section class="pricing" id="pricing">
-  <img class="deco d-tag" data-drift=".08" src="{{ asset('redesign/assets/tag.webp') }}?v=20261128h" alt="" loading="lazy">
-  <img class="deco d-scissors" data-drift="-.10" src="{{ asset('redesign/assets/scissors.webp') }}?v=20261128h" alt="" loading="lazy">
+  <img class="deco d-tag" data-drift=".08" src="{{ asset('redesign/assets/tag.webp') }}?v=20261128i" alt="" loading="lazy">
+  <img class="deco d-scissors" data-drift="-.10" src="{{ asset('redesign/assets/scissors.webp') }}?v=20261128i" alt="" loading="lazy">
   <h2>Pricing</h2>
   <p class="lead">A flat monthly fee. We do not count hours.</p>
   <ul class="included">
@@ -160,7 +169,7 @@
 </section>
 
 <section class="book" id="book">
-  <img class="deco d-pins" data-drift=".07" src="{{ asset('redesign/assets/pins.webp') }}?v=20261128h" alt="" loading="lazy">
+  <img class="deco d-pins" data-drift=".07" src="{{ asset('redesign/assets/pins.webp') }}?v=20261128i" alt="" loading="lazy">
   <h2>Bring your list.</h2>
   <p class="lead">Twenty minutes. Tell us what is on it and we will say what we would do first.</p>
   <form class="contact @if (session('contact_sent')) sent @endif" id="contact" method="post" action="{{ route('contact.store') }}">
@@ -173,7 +182,7 @@
     <p class="fine">By sending this you agree to our <a href="{{ route('privacy-policy') }}">privacy policy</a>.</p>
     <p class="form-status" role="status" aria-live="polite">@if (session('contact_sent'))Got it. We will write back to set up the call.@endif @error('client_name'){{ $message }}@enderror @error('client_email'){{ $message }}@enderror</p>
   </form>
-  <img class="prop glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261128h" alt="" width="682" height="239" loading="lazy">
+  <img class="prop glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261128i" alt="" width="682" height="239" loading="lazy">
 </section>
 
 </main>
@@ -186,6 +195,6 @@
 
 <script src="{{ asset('redesign/vendor/gsap.min.js') }}" defer></script>
 <script src="{{ asset('redesign/vendor/ScrollTrigger.min.js') }}" defer></script>
-<script src="{{ asset('redesign/app.js') }}?v=20261128h" defer></script>
+<script src="{{ asset('redesign/app.js') }}?v=20261128i" defer></script>
 </body>
 </html>
