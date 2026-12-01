@@ -10,10 +10,21 @@ use Illuminate\Support\Facades\Mail;
 
 class ContactController extends Controller
 {
+    private const MIN_SECONDS = 3;
+
     public function store(Request $request)
     {
-        // Bots fill the hidden field. Answer as if it worked and store nothing.
-        if (! $request->filled('website')) {
+        // Bots fill the hidden field or post without loading the page. Answer as if it worked and store nothing.
+        $age = $this->formAge($request);
+
+        if (! $request->filled('website') && $age !== null) {
+            // A person needs a few seconds to fill three fields. Ask to try again instead of dropping it.
+            if ($age < self::MIN_SECONDS) {
+                throw \Illuminate\Validation\ValidationException::withMessages([
+                    'client_name' => 'That was quick. Please press the button once more.',
+                ]);
+            }
+
             $data = $request->validate([
                 'client_name' => 'required|string|min:2|max:255',
                 'client_email' => 'required|email|max:255',
@@ -33,6 +44,18 @@ class ContactController extends Controller
         return $request->expectsJson()
             ? response()->json(['ok' => true])
             : redirect()->to('/#book')->with('contact_sent', true);
+    }
+
+    /** Seconds since the form was rendered, or null when the stamp is missing, forged or older than a day. */
+    private function formAge(Request $request): ?int
+    {
+        try {
+            $age = time() - (int) decrypt((string) $request->input('t'));
+        } catch (\Throwable $e) {
+            return null;
+        }
+
+        return $age >= 0 && $age <= 86400 ? $age : null;
     }
 
     private function notify(ContactUsRequest $contact): void
