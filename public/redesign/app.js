@@ -39,7 +39,7 @@
     b.type = 'button';
     b.className = 'note';
     b.setAttribute('aria-label', 'Tick off: ' + text);
-    b.innerHTML = `<img src="${BASE}assets/note-${color}.webp?v=20261130a" alt="" width="520" height="512"><span class="txt"></span>` +
+    b.innerHTML = `<img src="${BASE}assets/note-${color}.webp?v=20261130b" alt="" width="520" height="512"><span class="txt"></span>` +
       `<svg viewBox="0 0 130 130" aria-hidden="true"><path d="M14 70 L50 108 L118 20" pathLength="1"/></svg><span class="tag"></span>`;
     b.querySelector('.txt').textContent = text;
     b.querySelector('.tag').textContent = tagFor(text);
@@ -152,6 +152,7 @@
       if (r.status === 422) { const d = await r.json(); status.textContent = Object.values(d.errors || {}).flat()[0] || 'Please check the form.'; }
       else status.textContent = 'That did not go through. Write to hello@atrum.dev.';
     } catch (err) { status.textContent = 'That did not go through. Write to hello@atrum.dev.'; }
+    if (window.turnstile) try { turnstile.reset(); } catch (err) {}   // a used token cannot be sent twice
     btn.disabled = false;
   });
 

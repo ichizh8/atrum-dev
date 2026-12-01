@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Pages;
 use App\Http\Controllers\Controller;
 use App\Models\ContactUsRequest;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 
@@ -22,6 +23,12 @@ class ContactController extends Controller
             if ($age < self::MIN_SECONDS) {
                 throw \Illuminate\Validation\ValidationException::withMessages([
                     'client_name' => 'That was quick. Please press the button once more.',
+                ]);
+            }
+
+            if (! $this->passesTurnstile($request)) {
+                throw \Illuminate\Validation\ValidationException::withMessages([
+                    'client_name' => 'We could not confirm you are a person. Please try once more.',
                 ]);
             }
 
@@ -56,6 +63,36 @@ class ContactController extends Controller
         }
 
         return $age >= 0 && $age <= 86400 ? $age : null;
+    }
+
+    /** Cloudflare Turnstile. Skipped when no keys are set; lets the request through if Cloudflare cannot be reached. */
+    private function passesTurnstile(Request $request): bool
+    {
+        $secret = config('services.turnstile.secret');
+
+        if (! $secret || ! config('services.turnstile.site_key')) {
+            return true;
+        }
+
+        $token = (string) $request->input('cf-turnstile-response');
+
+        if ($token === '') {
+            return false;
+        }
+
+        try {
+            $reply = Http::asForm()->timeout(5)->post('https://challenges.cloudflare.com/turnstile/v0/siteverify', [
+                'secret' => $secret,
+                'response' => $token,
+                'remoteip' => $request->ip(),
+            ]);
+
+            return $reply->successful() ? (bool) $reply->json('success') : true;
+        } catch (\Throwable $e) {
+            Log::warning('Turnstile check unreachable: '.$e->getMessage());
+
+            return true;
+        }
     }
 
     private function notify(ContactUsRequest $contact): void

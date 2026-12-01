@@ -40,4 +40,10 @@ return [
         'notify_to' => env('CONTACT_NOTIFY_TO'),
     ],
 
+    // Cloudflare Turnstile on the contact form. Without both keys the check is skipped.
+    'turnstile' => [
+        'site_key' => env('TURNSTILE_SITE_KEY'),
+        'secret' => env('TURNSTILE_SECRET'),
+    ],
+
 ];
