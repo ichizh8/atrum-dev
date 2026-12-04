@@ -12,7 +12,7 @@
 <link rel="canonical" href="https://atrum.dev/privacy-policy">
 <meta name="theme-color" content="#1F36F0">
 <link rel="preload" href="{{ asset('redesign/fonts/fraunces.woff2') }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261204e">
+<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261204f">
 </head>
 <body class="plain">
 <a class="skip" href="#main">Skip to content</a>
@@ -25,36 +25,37 @@
 <main id="main">
 <section class="legal">
   <h1>Privacy policy</h1>
-  <p class="fine">Last updated: August 9, 2026</p>
+  <p class="fine">Last updated: December 4, 2026</p>
   <div class="legal-desk">
-    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261204e" alt="" width="260" height="339">
+    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261204f" alt="" width="260" height="339">
     <article class="legal-sheet">
       <h2>1. Who we are</h2>
-      <p>Atrum LLC is a Colorado limited liability company providing web development and AI automation services. Our contact email is <a href="mailto:hello@atrum.dev">hello@atrum.dev</a>.</p>
+      <p>Atrum LLC is a Colorado limited liability company. We are a software lab: we build our own tools and set them up for the companies that use them. Our contact email is <a href="mailto:hello@atrum.dev">hello@atrum.dev</a>.</p>
       <p>We are based in Colorado, United States. This policy explains how Atrum LLC collects, uses, stores, and protects personal information submitted through this website.</p>
       <h2>2. What data we collect</h2>
       <p>We only collect personal data that you voluntarily provide through our contact form. This includes:</p>
       <ul>
       <li>Full name</li>
       <li>Email address</li>
-      <li>Phone number (if provided)</li>
       <li>Message content</li>
       </ul>
+      <p>When you send the form, our server and our security provider also see technical data that every browser sends, such as your IP address. We use it only to tell people from bots.</p>
       <p>We do not collect any other personal data, and we do not track you across other websites.</p>
       <h2>3. How we use your data</h2>
       <p>The data you submit through the contact form is used solely to:</p>
       <ul>
       <li>Respond to your inquiry</li>
-      <li>Discuss a potential project or collaboration</li>
+      <li>Tell you about our tools and arrange a time to show them</li>
       </ul>
       <p>We will not use your data for marketing purposes without your explicit consent.</p>
       <h2>4. Data storage</h2>
       <p>All submitted data is stored securely in a database on our server. We take reasonable technical measures to protect your data from unauthorized access, alteration, or disclosure.</p>
-      <p>We retain your data only as long as necessary to handle your inquiry, after which it is deleted.</p>
+      <p>We keep your request while we are in contact with you and delete it when you ask.</p>
       <h2>5. Cookies</h2>
-      <p>This website uses only essential technical cookies required for the site to function (such as a session token for form security). We do not use analytics cookies, advertising cookies, or any third-party tracking cookies.</p>
+      <p>This website uses only essential technical cookies required for the site to function (such as a session token for form security). We do not use analytics cookies, advertising cookies, or any third-party tracking cookies. The bot check on the form is provided by Cloudflare and may set its own technical cookie.</p>
       <h2>6. Third-party sharing</h2>
-      <p>We do not sell, rent, or share your personal data with any third parties. Your information stays with us.</p>
+      <p>We do not sell or rent your personal data, and we do not share it for marketing.</p>
+      <p>To run this website we use a few service providers that process data on our behalf: Cloudflare (network protection and the bot check on the form), DigitalOcean (the server where requests are stored) and Resend (delivery of the email that tells us about your request).</p>
       <h2>7. Your rights</h2>
       <p>Depending on where you live, applicable privacy law may give you the right to:</p>
       <ul>
@@ -69,8 +70,8 @@
       <h2>9. Contact</h2>
       <p>If you have any questions about this privacy policy or how we handle your data, please reach out at <a href="mailto:hello@atrum.dev">hello@atrum.dev</a>.</p>
     </article>
-    <img class="prop legal-pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261204e" alt="" width="411" height="809" loading="lazy">
-    <img class="prop legal-glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261204e" alt="" width="682" height="239" loading="lazy">
+    <img class="prop legal-pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261204f" alt="" width="411" height="809" loading="lazy">
+    <img class="prop legal-glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261204f" alt="" width="682" height="239" loading="lazy">
   </div>
 </section>
 </main>

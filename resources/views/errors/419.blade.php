@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2026-05-05">
 <meta name="theme-color" content="#1F36F0">
 <link rel="preload" href="{{ asset('redesign/fonts/fraunces.woff2') }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261204e">
+<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261204f">
 </head>
 <body class="plain">
 <a class="skip" href="#main">Skip to content</a>
@@ -27,7 +27,7 @@
   <h1>This page sat open too long.</h1>
   <p class="lead">Go back, reload it and try again.</p>
   <a class="btn btn-big" href="/">Back to the start</a>
-  <img class="prop oops-prop small" src="{{ asset('redesign/assets/hourglass.webp') }}?v=20261204e" alt="" loading="lazy">
+  <img class="prop oops-prop small" src="{{ asset('redesign/assets/hourglass.webp') }}?v=20261204f" alt="" loading="lazy">
 </section>
 </main>
 
