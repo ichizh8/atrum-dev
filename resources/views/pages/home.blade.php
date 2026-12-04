@@ -12,21 +12,21 @@
 <meta property="og:description" content="Atrum is a software lab. Deep analytics, competitor monitoring and data layers for AI agents, set up and supported by the team that builds them.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Atrum">
-<meta property="og:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261204a">
+<meta property="og:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261204b">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Atrum. Software that notices first.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Atrum. Software that notices first">
 <meta name="twitter:description" content="Atrum is a software lab. Deep analytics, competitor monitoring and data layers for AI agents, set up and supported by the team that builds them.">
-<meta name="twitter:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261204a">
+<meta name="twitter:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261204b">
 <meta property="og:url" content="https://atrum.dev/">
 <link rel="canonical" href="https://atrum.dev/">
 <link rel="icon" href="/favicon.ico?v=2026-05-05" sizes="any">
 <link rel="icon" href="/favicon.svg?v=2026-05-05" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2026-05-05">
 <link rel="preload" href="{{ asset('redesign/fonts/fraunces.woff2') }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261204a">
+<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261204b">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,9 +36,9 @@
   <nav aria-label="Main">
     <a href="#get">What we build</a>
     <a href="#letter">The briefing</a>
-    <a href="#ai">How we work</a>
+    <a href="#research">The research</a>
   </nav>
-  <a class="btn btn-small" href="#book">Write to us</a>
+  <a class="btn btn-small" href="#book">Get in touch</a>
 </header>
 
 <main id="main">
@@ -51,8 +51,8 @@
 
   <div class="hero-foot">
     <div class="pitch">
-      <p class="sub">Atrum is a software lab. We build our own tools for deep analytics, competitor monitoring and data layers for AI agents. Then we set them up at your company and keep them running.</p>
-      <a class="btn" href="#book">Write to us</a>
+      <p class="sub">Atrum is a software lab. Our tools read your own numbers next to what is moving in your market. Every Monday you get a short list of openings. Each one is a guess worth testing.</p>
+      <a class="btn" href="#book">Get in touch</a>
     </div>
 
     <form class="add" id="add" autocomplete="off">
@@ -69,39 +69,76 @@
       <p><output id="count">0</output><span>noticed.<br>Sorted, checked, passed on.</span></p>
     </div>
   </div>
-  <img class="prop cup" src="{{ asset('redesign/assets/cup.webp') }}?v=20261204a" alt="" width="428" height="405" loading="lazy">
+  <img class="prop cup" src="{{ asset('redesign/assets/cup.webp') }}?v=20261204b" alt="" width="428" height="405" loading="lazy">
 </section>
 
-<section class="get" id="get">
-  <img class="deco d-swatches" data-drift=".10" src="{{ asset('redesign/assets/swatches.webp') }}?v=20261204a" alt="" loading="lazy">
-  <img class="deco d-tape" data-drift="-.07" src="{{ asset('redesign/assets/tape.webp') }}?v=20261204a" alt="" loading="lazy">
-  <h2>What we are building</h2>
-  <ul class="rows">
-    <li>
-      <p>Deep analytics. Your sales, requests and customer questions in one place, with the reasons behind the numbers.</p>
-      <span class="chip yellow" style="--r:-6deg">in the lab</span>
-    </li>
-    <li>
-      <p>Competitor watch. What changed around you this week: prices, pages, launches, hiring.</p>
-      <span class="chip pink" style="--r:5deg">in the lab</span>
-    </li>
-    <li>
-      <p>Data layers for AI agents. One clean layer between your systems and the agents your team uses, so an agent sees the right data and nothing else.</p>
-      <span class="chip blue" style="--r:-4deg">in the lab</span>
-    </li>
+<section class="pains" id="pains">
+  <h2>Sound familiar?</h2>
+  <ul>
+    <li><img class="pobj o-mega" src="{{ asset('redesign/assets/megaphone.webp') }}?v=20261204b" alt="" width="520" height="472" loading="lazy"><p>You post, you advertise, and <span class="mk">a month later<svg class="ink-mark ring-mark" viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M52 14C120 2 236 4 276 30c26 18 4 52-70 60-74 8-170 4-194-24C-6 40 40 12 110 8"/></svg></span> nobody can say what worked.</p></li>
+    <li><img class="pobj o-clips" src="{{ asset('redesign/assets/paperclips.webp') }}?v=20261204b" alt="" width="420" height="390" loading="lazy"><p>Your numbers sit in <span class="mk">ten tools.<svg class="ink-mark under" viewBox="0 0 108 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8c20-5 44-5 62-2 14 2 28 0 40-3"/></svg></span> Nobody reads them together.</p></li>
+    <li><span class="pobj o-cal" aria-hidden="true"><img src="{{ asset('redesign/assets/calendar.webp') }}?v=20261204b" alt="" width="560" height="597" loading="lazy"><b>12</b></span><p>A competitor changed a price <span class="mk">three weeks ago.<svg class="ink-mark ring-mark" viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M52 14C120 2 236 4 276 30c26 18 4 52-70 60-74 8-170 4-194-24C-6 40 40 12 110 8"/></svg></span> You heard it from a customer.</p></li>
+    <li><img class="pobj o-robot" src="{{ asset('redesign/assets/robot.webp') }}?v=20261204b" alt="" width="360" height="330" loading="lazy"><p>You tried AI. It writes fine. It does not say <span class="mk">what to do next.<svg class="ink-mark under" viewBox="0 0 108 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8c20-5 44-5 62-2 14 2 28 0 40-3"/></svg></span></p></li>
   </ul>
-  <p class="rule">Where they meet, there is an opening.</p>
-  <p class="team">Each one gets its own page here when it is public. Until then, ask us.</p>
+  <img class="prop p-pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261204b" alt="" width="411" height="809" loading="lazy">
+</section>
+
+<section class="layers" id="get">
+  <div class="layers-pin">
+    <div class="layers-copy">
+      <h2>What we are building</h2>
+      <ol class="lines">
+        <li data-step="1"><h3>Deep analytics</h3><p>Your layer. Sales, requests and customer questions, read in one place.</p><span class="lab">in the lab</span></li>
+        <li data-step="2"><h3>Competitor watch</h3><p>The market layer. What is moving around you this week.</p><span class="lab">in the lab</span></li>
+        <li data-step="3"><h3>Data layers for AI agents</h3><p>What holds the two together, so an agent reads both and nothing else.</p><span class="lab">in the lab</span></li>
+      </ol>
+      <p class="rule">Where they meet, there is an opening.</p>
+    </div>
+    <div class="table" aria-label="Two sheets of paper. Your layer lists sales, customer questions, response to past posts, requests and site search. The market layer, on tracing paper, lists competitor prices and pages, search interest, public discussions, voices in your niche and what AI assistants answer. Three pairs are circled: when is the window, what deserves a push, who can carry it.">
+      <div class="pad" aria-hidden="true">
+        <p class="hand head">Your layer</p>
+        <ul>
+          <li>sales</li>
+          <li>customer questions</li>
+          <li>response to past posts</li>
+          <li>requests</li>
+          <li>site search</li>
+        </ul>
+      </div>
+      <div class="trace" aria-hidden="true">
+        <p class="hand head">Market layer</p>
+        <ul>
+          <li>competitor prices and pages</li>
+          <li>search interest</li>
+          <li>public discussions</li>
+          <li>voices in your niche</li>
+          <li>what AI assistants answer</li>
+        </ul>
+        <svg class="loops" viewBox="0 0 651 830">
+          <path pathLength="1" d="M102 330C278 310 538 312 608 346C650 374 588 412 398 416C218 420 46 412 44 372C42 338 138 316 198 322"/>
+          <path pathLength="1" d="M102 443C278 428 538 425 608 454C650 487 588 530 398 529C218 528 46 525 44 490C42 451 138 429 198 430"/>
+          <path pathLength="1" d="M102 556C278 532 538 538 608 576C650 600 588 634 398 642C218 650 46 638 44 594C42 564 138 542 198 552"/>
+        </svg>
+      </div>
+      <img class="l-clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261204b" alt="" width="260" height="339" loading="lazy">
+      <span class="q q1" aria-hidden="true">When is the window?</span>
+      <span class="q q2" aria-hidden="true">What deserves a push?</span>
+      <span class="q q3" aria-hidden="true">Who can carry it?</span>
+      <img class="l-mag" src="{{ asset('redesign/assets/magnifier.webp') }}?v=20261204b" alt="" width="420" height="782" loading="lazy">
+      <img class="l-pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261204b" alt="" width="411" height="809" loading="lazy">
+    </div>
+  </div>
 </section>
 
 <section class="letter-sec" id="letter">
   <div class="letter-copy">
     <h2>The Monday briefing</h2>
-    <p class="lead">This is what our tools send. One page, in plain words: what moved, where the opening is, what we would do. Each line is a guess worth testing, and it says so.</p>
+    <p class="lead">This is what our tools send. One page, in plain words: what moved, where the opening is, what we would do. Each line is a guess worth testing. The next briefing says how it went.</p>
     <p class="fine ink">This one is a sample. The company and the numbers are made up.</p>
   </div>
   <div class="desk">
-    <img class="envelope" src="{{ asset('redesign/assets/envelope.webp') }}?v=20261204a" alt="" width="803" height="602" loading="lazy">
+    <div class="sheet-back" aria-hidden="true"></div>
+    <img class="envelope" src="{{ asset('redesign/assets/envelope.webp') }}?v=20261204b" alt="" width="803" height="602" loading="lazy">
     <article class="sheet" aria-label="Sample Monday briefing">
       <div class="sheet-body">
         <p class="meta"><span>Monday briefing</span><span>Sample</span></p>
@@ -113,30 +150,53 @@
         <h3>Around you</h3>
         <p class="ticked"><svg class="ink-mark tick" viewBox="0 0 26 26" aria-hidden="true"><path pathLength="1" d="M3 14l7 8L23 3"/></svg>A competitor cut its main price</p>
         <p class="ticked"><svg class="ink-mark tick" viewBox="0 0 26 26" aria-hidden="true"><path pathLength="1" d="M3 14l7 8L23 3"/></svg>Two new job posts for one role</p>
+        <h3>Last week's guesses</h3>
+        <p class="ticked"><svg class="ink-mark tick" viewBox="0 0 26 26" aria-hidden="true"><path pathLength="1" d="M3 14l7 8L23 3"/></svg>Two held</p>
+        <p class="ticked"><svg class="ink-mark tick" viewBox="0 0 26 26" aria-hidden="true"><path pathLength="1" d="M4 4l18 19M22 4L5 22"/></svg>One missed: the Tuesday push did nothing</p>
         <p class="sig">From the lab at Atrum</p>
       </div>
     </article>
-    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261204a" alt="" width="260" height="339" loading="lazy">
-    <img class="pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261204a" alt="" width="411" height="809" loading="lazy">
+    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261204b" alt="" width="260" height="339" loading="lazy">
+    <img class="pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261204b" alt="" width="411" height="809" loading="lazy">
   </div>
 </section>
 
-<section class="ai" id="ai">
-  <img class="deco d-stamper" data-drift=".09" src="{{ asset('redesign/assets/stamper.webp') }}?v=20261204a" alt="" loading="lazy">
+<section class="ai limits" id="research">
+  <img class="deco d-hourglass" data-drift=".08" src="{{ asset('redesign/assets/hourglass.webp') }}?v=20261204b" alt="" loading="lazy">
+  <h2 class="sr">What we do not promise</h2>
+  <p class="quote">We do not predict hits. <span class="nowrap-lg">Nobody can.</span></p>
+  <div class="stamp" aria-hidden="true">a guess<br>worth testing</div>
+  <p class="lead">We shorten the time between something starting to work and you noticing it. We say how sure we are. Next Monday we show which guesses held and which missed.</p>
+  <div class="papers-wrap">
+  <img class="books" src="{{ asset('redesign/assets/books.webp') }}?v=20261204b" alt="" width="620" height="702" loading="lazy">
+  <h3 class="papers-h">Built on twenty years of research on how things spread</h3>
+  <ol class="papers">
+    <li><a href="https://doi.org/10.1126/science.1121066" rel="noopener"><span class="yr">2006</span><span class="take">Same songs, different winners in every run. Chance is large.</span><span class="src">Salganik, Dodds, Watts. Science</span></a></li>
+    <li><a href="https://doi.org/10.1038/srep02522" rel="noopener"><span class="yr">2013</span><span class="take">What crosses from one community to the next early goes further.</span><span class="src">Weng, Menczer, Ahn. Scientific Reports</span></a></li>
+    <li><a href="https://doi.org/10.1145/2566486.2567997" rel="noopener"><span class="yr">2014</span><span class="take">Hard to call before it is posted. Much easier once it starts to move.</span><span class="src">Cheng, Adamic, Dow, Kleinberg, Leskovec. WWW conference</span></a></li>
+    <li><a href="https://doi.org/10.1287/mnsc.2015.2158" rel="noopener"><span class="yr">2016</span><span class="take">Most reach comes from a few big voices. Long chains of sharing are rare.</span><span class="src">Goel, Anderson, Hofman, Watts. Management Science</span></a></li>
+  </ol>
+  <p class="fine">Our own reading notes and experiments: <a href="https://chizh.us" rel="noopener">chizh.us</a></p>
+  </div>
+</section>
+
+<section class="ai how" id="ai">
+  <img class="deco d-tubes" data-drift=".08" src="{{ asset('redesign/assets/tubes.webp') }}?v=20261204b" alt="" loading="lazy">
+  <img class="deco d-flask" data-drift="-.06" src="{{ asset('redesign/assets/flask.webp') }}?v=20261204b" alt="" loading="lazy">
   <h2 class="sr">How we work</h2>
-  <p class="quote">Software first. <span class="nowrap-lg">A little service</span> around it.</p>
-  <div class="stamp" aria-hidden="true">built<br>in the lab</div>
+  <p class="quote small">Software first. <span class="nowrap-lg">A little service</span> around it.</p>
   <ul class="ai-list">
-    <li><h3>We build it for ourselves first</h3><p>Every tool starts as something we needed and could not buy.</p></li>
+    <li><h3>We try it on ourselves first</h3><p>Everything runs on our own and friendly projects before it reaches you.</p></li>
     <li><h3>We set it up with you</h3><p>We connect it to your systems and your data, and show your team how to use it.</p></li>
     <li><h3>We stay</h3><p>Support, fixes and new versions come from the people who wrote it.</p></li>
   </ul>
 </section>
 
 <section class="book" id="book">
-  <img class="deco d-pins" data-drift=".07" src="{{ asset('redesign/assets/pins.webp') }}?v=20261204a" alt="" loading="lazy">
-  <h2>Write to us.</h2>
-  <p class="lead">Ask what we are building. Tell us what you would like to know first, and we will say whether one of our tools fits.</p>
+  <img class="deco d-binoc" data-drift=".07" src="{{ asset('redesign/assets/binoculars.webp') }}?v=20261204b" alt="" loading="lazy">
+  <img class="deco d-compass" data-drift="-.06" src="{{ asset('redesign/assets/compass.webp') }}?v=20261204b" alt="" loading="lazy">
+  <h2>Get in touch.</h2>
+  <p class="lead">It is early, and we show it in person. Tell us what you would like to know first. We will set a time and walk you through it.</p>
   <form class="contact @if (session('contact_sent')) sent @endif" id="contact" method="post" action="{{ route('contact.store') }}">
     @csrf
     <input type="hidden" name="t" value="{{ encrypt(time()) }}">
@@ -146,11 +206,11 @@
     <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
     @if (config('services.turnstile.site_key') && config('services.turnstile.secret'))<div class="cf-turnstile wide" data-sitekey="{{ config('services.turnstile.site_key') }}" data-appearance="interaction-only" data-theme="light"></div>
     <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>@endif
-    <button class="btn btn-big" type="submit">Write to us</button>
+    <button class="btn btn-big" type="submit">Get in touch</button>
     <p class="fine">By sending this you agree to our <a href="{{ route('privacy-policy') }}">privacy policy</a>.</p>
     <p class="form-status" role="status" aria-live="polite">@if (session('contact_sent'))Got it. We will write back.@endif @error('client_name'){{ $message }}@enderror @error('client_email'){{ $message }}@enderror</p>
   </form>
-  <img class="prop glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261204a" alt="" width="682" height="239" loading="lazy">
+  <img class="prop glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261204b" alt="" width="682" height="239" loading="lazy">
 </section>
 
 </main>
@@ -163,6 +223,6 @@
 
 <script src="{{ asset('redesign/vendor/gsap.min.js') }}" defer></script>
 <script src="{{ asset('redesign/vendor/ScrollTrigger.min.js') }}" defer></script>
-<script src="{{ asset('redesign/app.js') }}?v=20261204a" defer></script>
+<script src="{{ asset('redesign/app.js') }}?v=20261204b" defer></script>
 </body>
 </html>

@@ -39,7 +39,7 @@
     b.type = 'button';
     b.className = 'note';
     b.setAttribute('aria-label', 'Noticed: ' + text);
-    b.innerHTML = `<img src="${BASE}assets/note-${color}.webp?v=20261204a" alt="" width="520" height="512"><span class="txt"></span>` +
+    b.innerHTML = `<img src="${BASE}assets/note-${color}.webp?v=20261204b" alt="" width="520" height="512"><span class="txt"></span>` +
       `<svg viewBox="0 0 130 130" aria-hidden="true"><path d="M14 70 L50 108 L118 20" pathLength="1"/></svg><span class="tag"></span>`;
     b.querySelector('.txt').textContent = text;
     b.querySelector('.tag').textContent = tagFor(text);
@@ -201,5 +201,29 @@
 
   // reveals: a class flips when the thing scrolls in, CSS does the motion (styles.css, "reveals")
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -16% 0px' });
-  document.querySelectorAll('.chip, .desk, .stamp, .who .list, .sheets').forEach(el => io.observe(el));
+  document.querySelectorAll('.chip, .desk, .stamp, .pains li').forEach(el => io.observe(el));
+
+  // two layers: tracing paper slides over the ruled sheet, the pencil circles where the lines meet
+  const layers = document.querySelector('.layers');
+  if (layers) {
+    const lines = [...layers.querySelectorAll('.lines li')];
+    const step = n => lines.forEach((li, i) => li.classList.toggle('on', narrow ? i === n - 1 : i < n));
+    const narrow = matchMedia('(max-width: 1000px)').matches;
+    step(1);
+    const tl = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: layers, start: 'top top', end: 'bottom bottom', scrub: .6 } });
+    const from = narrow ? { xPercent: 150, yPercent: -8, rotation: 16 } : { xPercent: 190, yPercent: -18, rotation: 22 };
+    tl.fromTo('.trace', from, { xPercent: 0, yPercent: 0, rotation: 0, duration: 3.2, ease: 'power2.out' }, .6)
+      .call(() => step(tl.scrollTrigger.direction < 0 ? 1 : 2), null, 1.3)
+      .fromTo('.pad', { rotation: 0 }, { rotation: -1.2, duration: .5 }, 3.4);
+    layers.querySelectorAll('.loops path').forEach((p, i) => {
+      const at = 4.1 + i * 1.25;
+      tl.fromTo(p, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: .8, ease: 'power1.inOut' }, at)
+        .fromTo('.q' + (i + 1), { autoAlpha: 0, scale: 1.7, rotation: 30 }, { autoAlpha: 1, scale: 1, rotation: 0, duration: .45, ease: 'back.out(1.6)' }, at + .55);
+    });
+    tl.fromTo('.l-mag', { autoAlpha: 0, xPercent: -150, yPercent: 40, rotation: -60 }, { autoAlpha: 1, xPercent: 0, yPercent: 0, rotation: 0, duration: 1, ease: 'power2.out' }, 3.5);
+    tl.fromTo('.l-clip', { autoAlpha: 0, yPercent: -220, rotation: -24 }, { autoAlpha: 1, yPercent: 0, rotation: 0, duration: .5, ease: 'power3.in' }, 8)
+      .call(() => step(tl.scrollTrigger.direction < 0 ? 2 : 3), null, 8.4)
+      .fromTo('.layers .rule', { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: .6, ease: 'power2.out' }, 8.6)
+      .to({}, { duration: .9 });
+  }
 })();
