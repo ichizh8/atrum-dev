@@ -1,4 +1,4 @@
-/* Atrum home. The pile: notes land on the promise, get ticked off one at a time, and the visitor can add their own. */
+/* Atrum home. The pile: signals land on the headline, get looked at one at a time, and the visitor can add a question. */
 (() => {
   const BASE = new URL('.', document.currentScript.src).href;   // assets sit next to this script
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -14,32 +14,32 @@
 
   // text, colour, left %, top %, rotation
   const DESK = [
-    ['fix the checkout', 'yellow', 3, 6, -7], ['new photos for the site', 'pink', 23, -4, 5],
-    ['Instagram ad for Saturday', 'blue', 43, 10, -4], ['why did sales drop??', 'yellow', 64, -2, 8],
-    ['what is GA4', 'pink', 11, 52, 6], ['update opening hours', 'yellow', 31, 46, -9],
-    ['answer the reviews', 'blue', 52, 56, 4], ['try that AI thing', 'yellow', 73, 44, -6],
-    ['newsletter (late)', 'pink', 60, 90, 3],
+    ['competitor cut a price', 'yellow', 3, 6, -7], ['this post is taking off', 'pink', 23, -4, 5],
+    ['searches are up', 'blue', 43, 10, -4], ['same question, 9 times', 'yellow', 64, -2, 8],
+    ['two new job posts', 'pink', 11, 52, 6], ['a quiet page got busy', 'yellow', 31, 46, -9],
+    ["the agent can't see this", 'blue', 52, 56, 4], ['new page on their site', 'yellow', 73, 44, -6],
+    ['an opening this week', 'pink', 60, 90, 3],
   ];
   const PHONE = [
-    ['fix the checkout', 'yellow', 1, 2, -7], ['why did sales drop??', 'pink', 52, 9, 6],
-    ['Instagram ad for Saturday', 'blue', 22, 33, -4], ['what is GA4', 'yellow', 60, 44, 8],
-    ['update opening hours', 'pink', 4, 62, 5], ['try that AI thing', 'yellow', 46, 74, -6],
+    ['competitor cut a price', 'yellow', 1, 2, -7], ['searches are up', 'pink', 52, 9, 6],
+    ['this post is taking off', 'blue', 22, 33, -4], ['two new job posts', 'yellow', 60, 44, 8],
+    ['same question, 9 times', 'pink', 4, 62, 5], ['an opening this week', 'yellow', 46, 74, -6],
   ];
   const ORDER = phone ? [0, 3, 1, 4, 2, 5] : [0, 3, 5, 1, 7, 2, 4, 6, 8];
   const COLORS = ['yellow', 'pink', 'blue'];
-  // what the little tag says while a note is being done
-  const TAGS = { 'fix the checkout': 'on it', 'new photos for the site': 'picking the good ones', 'Instagram ad for Saturday': 'ready by Friday',
-    'why did sales drop??': 'reading the numbers', 'what is GA4': 'explaining, slowly', 'update opening hours': 'two minutes',
-    'answer the reviews': 'being polite', 'try that AI thing': 'a person is checking', 'newsletter (late)': 'sorry, sending', 'one more thing': 'of course' };
-  const tagFor = t => TAGS[t] || (/coffee|espresso|latte/i.test(t) ? 'finally, a real task' : /\bai\b|chatgpt/i.test(t) ? 'a person will check' : 'working on this one');
+  // what the little tag says while a note is being looked at
+  const TAGS = { 'competitor cut a price': 'checked twice', 'this post is taking off': 'worth a push', 'searches are up': 'few answers yet',
+    'same question, 9 times': 'write the answer', 'two new job posts': 'they are hiring', 'a quiet page got busy': 'found the reason',
+    "the agent can't see this": 'connected', 'new page on their site': 'read it', 'an opening this week': 'told the team', 'one more signal': 'noted' };
+  const tagFor = t => TAGS[t] || (/coffee|espresso|latte/i.test(t) ? 'finally, a real question' : 'looking into it');
   let done = 0, userTurn = 0;
 
   function makeNote(text, color) {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'note';
-    b.setAttribute('aria-label', 'Tick off: ' + text);
-    b.innerHTML = `<img src="${BASE}assets/note-${color}.webp?v=20261130b" alt="" width="520" height="512"><span class="txt"></span>` +
+    b.setAttribute('aria-label', 'Noticed: ' + text);
+    b.innerHTML = `<img src="${BASE}assets/note-${color}.webp?v=20261204a" alt="" width="520" height="512"><span class="txt"></span>` +
       `<svg viewBox="0 0 130 130" aria-hidden="true"><path d="M14 70 L50 108 L118 20" pathLength="1"/></svg><span class="tag"></span>`;
     b.querySelector('.txt').textContent = text;
     b.querySelector('.tag').textContent = tagFor(text);
@@ -105,7 +105,7 @@
   let more = false;
   const oneMore = () => {
     if (more || document.hidden) return; more = true;
-    const n = makeNote('one more thing', 'pink');
+    const n = makeNote('one more signal', 'pink');
     drop(n, phone ? 30 : 40, phone ? 30 : 18, 4, 0);
     gsap.delayedCall(1.6, () => clear(n));
   };
@@ -148,7 +148,7 @@
     btn.disabled = true; status.textContent = '';
     try {
       const r = await fetch(contact.action, { method: 'POST', body: new FormData(contact), headers: { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' } });
-      if (r.ok) { contact.classList.add('sent'); status.textContent = 'Got it. We will write back to set up the call.'; return; }
+      if (r.ok) { contact.classList.add('sent'); status.textContent = 'Got it. We will write back.'; return; }
       if (r.status === 422) { const d = await r.json(); status.textContent = Object.values(d.errors || {}).flat()[0] || 'Please check the form.'; }
       else status.textContent = 'That did not go through. Write to hello@atrum.dev.';
     } catch (err) { status.textContent = 'That did not go through. Write to hello@atrum.dev.'; }
@@ -158,7 +158,7 @@
 
   // small things
   const title = document.title;
-  document.addEventListener('visibilitychange', () => { document.title = document.hidden ? 'Your list is waiting. Atrum' : title; });
+  document.addEventListener('visibilitychange', () => { document.title = document.hidden ? 'Something moved. Atrum' : title; });
 
   const stamp = document.querySelector('.stamp');
   if (stamp) stamp.addEventListener('click', () => {                 // stamp it again

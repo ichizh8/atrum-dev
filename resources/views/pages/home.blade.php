@@ -4,29 +4,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Atrum. The extra digital team for small and busy businesses</title>
-<meta name="description" content="Website, marketing and AI tools for a flat monthly fee. Every month you know what to do next.">
+<title>Atrum. Software that notices first</title>
+<meta name="description" content="Atrum is a software lab. Tools for deep analytics, competitor monitoring and data layers for AI agents, set up and supported by the team that builds them.">
 <meta name="theme-color" content="#1F36F0">
 <meta name="csrf-token" content="{{ csrf_token() }}">
-<meta property="og:title" content="Atrum. The extra digital team for small and busy businesses">
-<meta property="og:description" content="Website, marketing and AI tools for a flat monthly fee. Every month you know what to do next.">
+<meta property="og:title" content="Atrum. Software that notices first">
+<meta property="og:description" content="Atrum is a software lab. Deep analytics, competitor monitoring and data layers for AI agents, set up and supported by the team that builds them.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Atrum">
-<meta property="og:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261130b">
+<meta property="og:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261204a">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Atrum. The extra digital team for small and busy businesses.">
+<meta property="og:image:alt" content="Atrum. Software that notices first.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Atrum. The extra digital team for small and busy businesses">
-<meta name="twitter:description" content="Website, marketing and AI tools for a flat monthly fee. Every month you know what to do next.">
-<meta name="twitter:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261130b">
+<meta name="twitter:title" content="Atrum. Software that notices first">
+<meta name="twitter:description" content="Atrum is a software lab. Deep analytics, competitor monitoring and data layers for AI agents, set up and supported by the team that builds them.">
+<meta name="twitter:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261204a">
 <meta property="og:url" content="https://atrum.dev/">
 <link rel="canonical" href="https://atrum.dev/">
 <link rel="icon" href="/favicon.ico?v=2026-05-05" sizes="any">
 <link rel="icon" href="/favicon.svg?v=2026-05-05" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2026-05-05">
 <link rel="preload" href="{{ asset('redesign/fonts/fraunces.woff2') }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261130b">
+<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261204a">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -34,180 +34,135 @@
 <header class="nav">
   <a class="brand" href="#top" aria-label="Atrum, home"><span class="mark" aria-hidden="true"></span>atrum</a>
   <nav aria-label="Main">
-    <a href="#get">What you get</a>
-    <a href="#letter">The monthly letter</a>
-    <a href="#pricing">Pricing</a>
+    <a href="#get">What we build</a>
+    <a href="#letter">The briefing</a>
+    <a href="#ai">How we work</a>
   </nav>
-  <a class="btn btn-small" href="#book">Book a call</a>
+  <a class="btn btn-small" href="#book">Write to us</a>
 </header>
 
 <main id="main">
 
 <section class="hero" id="top">
   <div class="hero-type">
-    <h1>The extra digital team for <em>small and busy businesses.</em></h1>
+    <h1>We build software that <em>notices first.</em></h1>
     <div class="notes" id="notes"></div>
   </div>
 
   <div class="hero-foot">
     <div class="pitch">
-      <p class="sub">Website, marketing and AI tools for a flat monthly fee. Every month you know what to do next.</p>
-      <a class="btn" href="#book">Book a 20-minute call</a>
+      <p class="sub">Atrum is a software lab. We build our own tools for deep analytics, competitor monitoring and data layers for AI agents. Then we set them up at your company and keep them running.</p>
+      <a class="btn" href="#book">Write to us</a>
     </div>
 
     <form class="add" id="add" autocomplete="off">
-      <label for="task">What is on your list?</label>
+      <label for="task">What do you want to know first?</label>
       <div class="add-row">
-        <input id="task" name="task" type="text" maxlength="34" placeholder="fix the contact form" enterkeyhint="done">
+        <input id="task" name="task" type="text" maxlength="34" placeholder="what competitors changed" enterkeyhint="done">
         <button class="btn btn-ink" type="submit">Stick it on</button>
       </div>
-      <p class="fine">Only you see it. Bring it to the call.</p>
+      <p class="fine">Only you see it. Send it to us below.</p>
     </form>
 
     <div class="tray" aria-live="polite">
       <div class="stack" id="stack"></div>
-      <p><output id="count">0</output><span>off the list.<br>One at a time, checked by a person.</span></p>
+      <p><output id="count">0</output><span>noticed.<br>Sorted, checked, passed on.</span></p>
     </div>
   </div>
-  <img class="prop cup" src="{{ asset('redesign/assets/cup.webp') }}?v=20261130b" alt="" width="428" height="405" loading="lazy">
+  <img class="prop cup" src="{{ asset('redesign/assets/cup.webp') }}?v=20261204a" alt="" width="428" height="405" loading="lazy">
 </section>
 
 <section class="get" id="get">
-  <img class="deco d-swatches" data-drift=".10" src="{{ asset('redesign/assets/swatches.webp') }}?v=20261130b" alt="" loading="lazy">
-  <img class="deco d-tape" data-drift="-.07" src="{{ asset('redesign/assets/tape.webp') }}?v=20261130b" alt="" loading="lazy">
-  <h2>What you get each month</h2>
+  <img class="deco d-swatches" data-drift=".10" src="{{ asset('redesign/assets/swatches.webp') }}?v=20261204a" alt="" loading="lazy">
+  <img class="deco d-tape" data-drift="-.07" src="{{ asset('redesign/assets/tape.webp') }}?v=20261204a" alt="" loading="lazy">
+  <h2>What we are building</h2>
   <ul class="rows">
     <li>
-      <p>Your website. Built, kept running, and new things added when you need them.</p>
-      <span class="chip yellow" style="--r:-6deg">the site</span>
+      <p>Deep analytics. Your sales, requests and customer questions in one place, with the reasons behind the numbers.</p>
+      <span class="chip yellow" style="--r:-6deg">in the lab</span>
     </li>
     <li>
-      <p>The small jobs around it. A bit of design, an ad on social media, a look at your numbers.</p>
-      <span class="chip pink" style="--r:5deg">the small stuff</span>
+      <p>Competitor watch. What changed around you this week: prices, pages, launches, hiring.</p>
+      <span class="chip pink" style="--r:5deg">in the lab</span>
     </li>
     <li>
-      <p>You always have someone to ask. We explain how things work and which tools are worth paying for.</p>
-      <span class="chip blue" style="--r:-4deg">someone to ask</span>
-    </li>
-    <li>
-      <p>A monthly letter: what we see, what we would try next, what we already fixed.</p>
-      <span class="chip yellow" style="--r:4deg">one page</span>
+      <p>Data layers for AI agents. One clean layer between your systems and the agents your team uses, so an agent sees the right data and nothing else.</p>
+      <span class="chip blue" style="--r:-4deg">in the lab</span>
     </li>
   </ul>
-  <p class="rule">We work on one task at a time. Your queue can be as long as you like.</p>
+  <p class="rule">Where they meet, there is an opening.</p>
+  <p class="team">Each one gets its own page here when it is public. Until then, ask us.</p>
 </section>
 
 <section class="letter-sec" id="letter">
   <div class="letter-copy">
-    <h2>The monthly letter</h2>
-    <p class="lead">One page, once a month, in plain words. Some of it comes from your numbers, some from what we have seen work elsewhere. Each idea is a guess worth testing, and we say so.</p>
-    <p class="fine ink">This one is a sample. The business and the numbers are made up.</p>
+    <h2>The Monday briefing</h2>
+    <p class="lead">This is what our tools send. One page, in plain words: what moved, where the opening is, what we would do. Each line is a guess worth testing, and it says so.</p>
+    <p class="fine ink">This one is a sample. The company and the numbers are made up.</p>
   </div>
   <div class="desk">
-    <img class="envelope" src="{{ asset('redesign/assets/envelope.webp') }}?v=20261130b" alt="" width="803" height="602" loading="lazy">
-    <article class="sheet" aria-label="Sample monthly letter">
+    <img class="envelope" src="{{ asset('redesign/assets/envelope.webp') }}?v=20261204a" alt="" width="803" height="602" loading="lazy">
+    <article class="sheet" aria-label="Sample Monday briefing">
       <div class="sheet-body">
-        <p class="meta"><span>Monthly letter, November</span><span>Sample</span></p>
-        <p>Good morning. Here is your month.</p>
-        <h3>What the numbers say</h3>
-        <p><span class="big">41<svg class="ink-mark" viewBox="0 0 126 96" aria-hidden="true"><path pathLength="1" d="M92 14C62 2 18 9 10 42c-7 31 30 48 64 43 31-5 48-26 41-50C108 14 72 7 48 14"/></svg></span> enquiries. Last month: 29. Most came from the Saturday ad.</p>
-        <h3>What we would try</h3>
-        <p>Keep the ad through December. <span class="rel">Our guess: it pays for itself.<svg class="ink-mark under" viewBox="0 0 108 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8c20-5 44-5 62-2 14 2 28 0 40-3"/></svg></span> We will check in January.</p>
-        <h3>What we already fixed</h3>
-        <p class="ticked"><svg class="ink-mark tick" viewBox="0 0 26 26" aria-hidden="true"><path pathLength="1" d="M3 14l7 8L23 3"/></svg>Booking form on phones</p>
-        <p class="ticked"><svg class="ink-mark tick" viewBox="0 0 26 26" aria-hidden="true"><path pathLength="1" d="M3 14l7 8L23 3"/></svg>Opening hours on Google</p>
-        <p class="sig">Your team at Atrum</p>
+        <p class="meta"><span>Monday briefing</span><span>Sample</span></p>
+        <p>Good morning. Three things from last week.</p>
+        <h3>Worth a push</h3>
+        <p><span class="big">3x<svg class="ink-mark" viewBox="0 0 126 96" aria-hidden="true"><path pathLength="1" d="M92 14C62 2 18 9 10 42c-7 31 30 48 64 43 31-5 48-26 41-50C108 14 72 7 48 14"/></svg></span> the usual early response on Tuesday's post. Our guess: it goes further with help today.</p>
+        <h3>An opening</h3>
+        <p>Searches for "repair or replace" are climbing. Few pages answer well. <span class="rel">You already have one.<svg class="ink-mark under" viewBox="0 0 108 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8c20-5 44-5 62-2 14 2 28 0 40-3"/></svg></span></p>
+        <h3>Around you</h3>
+        <p class="ticked"><svg class="ink-mark tick" viewBox="0 0 26 26" aria-hidden="true"><path pathLength="1" d="M3 14l7 8L23 3"/></svg>A competitor cut its main price</p>
+        <p class="ticked"><svg class="ink-mark tick" viewBox="0 0 26 26" aria-hidden="true"><path pathLength="1" d="M3 14l7 8L23 3"/></svg>Two new job posts for one role</p>
+        <p class="sig">From the lab at Atrum</p>
       </div>
     </article>
-    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261130b" alt="" width="260" height="339" loading="lazy">
-    <img class="pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261130b" alt="" width="411" height="809" loading="lazy">
+    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261204a" alt="" width="260" height="339" loading="lazy">
+    <img class="pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261204a" alt="" width="411" height="809" loading="lazy">
   </div>
 </section>
 
 <section class="ai" id="ai">
-  <img class="deco d-stamper" data-drift=".09" src="{{ asset('redesign/assets/stamper.webp') }}?v=20261130b" alt="" loading="lazy">
-  <h2 class="sr">How we use AI</h2>
-  <p class="quote">We use AI in everything we do. <span class="nowrap-lg">A person checks every result</span> before it reaches you.</p>
-  <div class="stamp" aria-hidden="true">checked<br>by a person</div>
+  <img class="deco d-stamper" data-drift=".09" src="{{ asset('redesign/assets/stamper.webp') }}?v=20261204a" alt="" loading="lazy">
+  <h2 class="sr">How we work</h2>
+  <p class="quote">Software first. <span class="nowrap-lg">A little service</span> around it.</p>
+  <div class="stamp" aria-hidden="true">built<br>in the lab</div>
   <ul class="ai-list">
-    <li><h3>AI for your own team</h3><p>We pick the tools that fit your business, set them up and show your people how to use them.</p></li>
-    <li><h3>Your letter, every month</h3><p>AI gathers the numbers. A person reads them, adds what we know and writes it.</p></li>
-    <li><h3>An assistant on your site</h3><p>A chat on your own site that answers the questions your customers ask most, at any hour. Paid add-on.</p></li>
+    <li><h3>We build it for ourselves first</h3><p>Every tool starts as something we needed and could not buy.</p></li>
+    <li><h3>We set it up with you</h3><p>We connect it to your systems and your data, and show your team how to use it.</p></li>
+    <li><h3>We stay</h3><p>Support, fixes and new versions come from the people who wrote it.</p></li>
   </ul>
-</section>
-
-<section class="who" id="who">
-  <img class="deco d-plant" data-drift=".10" src="{{ asset('redesign/assets/plant.webp') }}?v=20261130b" alt="" loading="lazy">
-  <h2>Who we work with</h2>
-  <p class="lead">Businesses in the United States and Europe. Some have no marketing or IT person at all. Others have a small team with more work than hands.</p>
-  <p class="list">
-    <span class="pair">Stores <img src="{{ asset('redesign/assets/glasses.webp') }}?v=20261130b" alt="" class="in g" loading="lazy"></span>
-    <span class="pair">schools <img src="{{ asset('redesign/assets/blocks.webp') }}?v=20261130b" alt="" class="in b" loading="lazy"></span>
-    <span class="pair">studios <img src="{{ asset('redesign/assets/shoe.webp') }}?v=20261130b" alt="" class="in s" loading="lazy"></span>
-    <span class="pair">cafes <img src="{{ asset('redesign/assets/cup.webp') }}?v=20261130b" alt="" class="in c" loading="lazy"></span>
-    <span class="pair">service companies <img src="{{ asset('redesign/assets/leaf.webp') }}?v=20261130b" alt="" class="in l" loading="lazy"></span>
-    <span class="pair">manufacturers <img src="{{ asset('redesign/assets/wrench.webp') }}?v=20261130b" alt="" class="in w" loading="lazy"></span>
-    <span class="pair">games <img src="{{ asset('redesign/assets/joystick.webp') }}?v=20261130b" alt="" class="in j" loading="lazy"></span>
-    <span class="pair">web3 projects <img src="{{ asset('redesign/assets/key.webp') }}?v=20261130b" alt="" class="in k" loading="lazy"></span>
-    <span class="pair">tech startups <img src="{{ asset('redesign/assets/plane.webp') }}?v=20261130b" alt="" class="in p" loading="lazy"></span>
-  </p>
-
-  <h2 class="second">What we bring</h2>
-  <p class="list">
-    <span class="pair">Branding <img src="{{ asset('redesign/assets/swatches.webp') }}?v=20261130b" alt="" class="in sw" loading="lazy"></span>
-    <span class="pair">UX and UI <img src="{{ asset('redesign/assets/pins.webp') }}?v=20261130b" alt="" class="in pn" loading="lazy"></span>
-    <span class="pair">design <img src="{{ asset('redesign/assets/crayons.webp') }}?v=20261130b" alt="" class="in cr" loading="lazy"></span>
-    <span class="pair">analytics <img src="{{ asset('redesign/assets/pencil.webp') }}?v=20261130b" alt="" class="in pc" loading="lazy"></span>
-    <span class="pair">AI integration <img src="{{ asset('redesign/assets/stamper.webp') }}?v=20261130b" alt="" class="in st" loading="lazy"></span>
-  </p>
-  <p class="team">We are five people. We have worked with AI since 2021. There is always a person responsible for the result.</p>
-</section>
-
-<section class="pricing" id="pricing">
-  <img class="deco d-tag" data-drift=".08" src="{{ asset('redesign/assets/tag.webp') }}?v=20261130b" alt="" loading="lazy">
-  <img class="deco d-scissors" data-drift="-.10" src="{{ asset('redesign/assets/scissors.webp') }}?v=20261130b" alt="" loading="lazy">
-  <h2>Pricing</h2>
-  <p class="lead">A flat monthly fee. We do not count hours.</p>
-  <ul class="included">
-    <li>One active task at a time. No limit on the queue.</li>
-    <li>Your site looked after, small jobs included.</li>
-    <li>The monthly letter with findings and next steps.</li>
-    <li>AI tools chosen and set up, and your team shown how to use them.</li>
-    <li>The assistant on your site costs extra.</li>
-  </ul>
-  <p class="team">Two plans. Ask for the prices on the call.</p>
 </section>
 
 <section class="book" id="book">
-  <img class="deco d-pins" data-drift=".07" src="{{ asset('redesign/assets/pins.webp') }}?v=20261130b" alt="" loading="lazy">
-  <h2>Bring your list.</h2>
-  <p class="lead">Twenty minutes. Tell us what is on it and we will say what we would do first.</p>
+  <img class="deco d-pins" data-drift=".07" src="{{ asset('redesign/assets/pins.webp') }}?v=20261204a" alt="" loading="lazy">
+  <h2>Write to us.</h2>
+  <p class="lead">Ask what we are building. Tell us what you would like to know first, and we will say whether one of our tools fits.</p>
   <form class="contact @if (session('contact_sent')) sent @endif" id="contact" method="post" action="{{ route('contact.store') }}">
     @csrf
     <input type="hidden" name="t" value="{{ encrypt(time()) }}">
     <label>Your name<input name="client_name" type="text" required minlength="2" maxlength="255" autocomplete="name"></label>
     <label>Email<input name="client_email" type="email" required maxlength="255" autocomplete="email"></label>
-    <label class="wide">What is on your list?<textarea name="client_message" id="list" rows="4" maxlength="3000"></textarea></label>
+    <label class="wide">What do you want to know first?<textarea name="client_message" id="list" rows="4" maxlength="3000"></textarea></label>
     <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
     @if (config('services.turnstile.site_key') && config('services.turnstile.secret'))<div class="cf-turnstile wide" data-sitekey="{{ config('services.turnstile.site_key') }}" data-appearance="interaction-only" data-theme="light"></div>
     <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>@endif
-    <button class="btn btn-big" type="submit">Ask for a call</button>
+    <button class="btn btn-big" type="submit">Write to us</button>
     <p class="fine">By sending this you agree to our <a href="{{ route('privacy-policy') }}">privacy policy</a>.</p>
-    <p class="form-status" role="status" aria-live="polite">@if (session('contact_sent'))Got it. We will write back to set up the call.@endif @error('client_name'){{ $message }}@enderror @error('client_email'){{ $message }}@enderror</p>
+    <p class="form-status" role="status" aria-live="polite">@if (session('contact_sent'))Got it. We will write back.@endif @error('client_name'){{ $message }}@enderror @error('client_email'){{ $message }}@enderror</p>
   </form>
-  <img class="prop glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261130b" alt="" width="682" height="239" loading="lazy">
+  <img class="prop glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261204a" alt="" width="682" height="239" loading="lazy">
 </section>
 
 </main>
 
 <footer>
   <span>&copy; 2026 Atrum LLC</span>
-  <span class="last">That is the whole list.</span>
+  <span class="last">More when it is ready.</span>
   <a href="{{ route('privacy-policy') }}">Privacy policy</a>
 </footer>
 
 <script src="{{ asset('redesign/vendor/gsap.min.js') }}" defer></script>
 <script src="{{ asset('redesign/vendor/ScrollTrigger.min.js') }}" defer></script>
-<script src="{{ asset('redesign/app.js') }}?v=20261130b" defer></script>
+<script src="{{ asset('redesign/app.js') }}?v=20261204a" defer></script>
 </body>
 </html>
