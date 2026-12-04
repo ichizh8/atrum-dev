@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2026-05-05">
 <meta name="theme-color" content="#1F36F0">
 <link rel="preload" href="{{ asset('redesign/fonts/fraunces.woff2') }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261204f">
+<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261204g">
 </head>
 <body class="plain">
 <a class="skip" href="#main">Skip to content</a>
@@ -27,7 +27,7 @@
   <h1>We are updating the site.</h1>
   <p class="lead">It will be back in a few minutes.</p>
   <a class="btn btn-big" href="/">Back to the start</a>
-  <img class="prop oops-prop " src="{{ asset('redesign/assets/flask.webp') }}?v=20261204f" alt="" loading="lazy">
+  <img class="prop oops-prop " src="{{ asset('redesign/assets/flask.webp') }}?v=20261204g" alt="" loading="lazy">
 </section>
 </main>
 

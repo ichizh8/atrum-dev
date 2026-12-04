@@ -9,10 +9,19 @@
 <link rel="icon" href="/favicon.ico?v=2026-05-05" sizes="any">
 <link rel="icon" href="/favicon.svg?v=2026-05-05" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2026-05-05">
+<meta property="og:title" content="Privacy policy. Atrum">
+<meta property="og:description" content="How Atrum LLC collects, uses and protects the personal information sent through this website.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atrum">
+<meta property="og:url" content="https://atrum.dev/privacy-policy">
+<meta property="og:image" content="https://atrum.dev/redesign/assets/og.jpg?v=20261204g">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://atrum.dev/privacy-policy">
 <meta name="theme-color" content="#1F36F0">
 <link rel="preload" href="{{ asset('redesign/fonts/fraunces.woff2') }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261204f">
+<link rel="stylesheet" href="{{ asset('redesign/styles.css') }}?v=20261204g">
 </head>
 <body class="plain">
 <a class="skip" href="#main">Skip to content</a>
@@ -27,7 +36,7 @@
   <h1>Privacy policy</h1>
   <p class="fine">Last updated: December 4, 2026</p>
   <div class="legal-desk">
-    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261204f" alt="" width="260" height="339">
+    <img class="clip" src="{{ asset('redesign/assets/clip.webp') }}?v=20261204g" alt="" width="260" height="339">
     <article class="legal-sheet">
       <h2>1. Who we are</h2>
       <p>Atrum LLC is a Colorado limited liability company. We are a software lab: we build our own tools and set them up for the companies that use them. Our contact email is <a href="mailto:hello@atrum.dev">hello@atrum.dev</a>.</p>
@@ -70,8 +79,8 @@
       <h2>9. Contact</h2>
       <p>If you have any questions about this privacy policy or how we handle your data, please reach out at <a href="mailto:hello@atrum.dev">hello@atrum.dev</a>.</p>
     </article>
-    <img class="prop legal-pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261204f" alt="" width="411" height="809" loading="lazy">
-    <img class="prop legal-glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261204f" alt="" width="682" height="239" loading="lazy">
+    <img class="prop legal-pencil" src="{{ asset('redesign/assets/pencil.webp') }}?v=20261204g" alt="" width="411" height="809" loading="lazy">
+    <img class="prop legal-glasses" src="{{ asset('redesign/assets/glasses.webp') }}?v=20261204g" alt="" width="682" height="239" loading="lazy">
   </div>
 </section>
 </main>
