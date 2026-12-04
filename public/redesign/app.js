@@ -39,7 +39,7 @@
     b.type = 'button';
     b.className = 'note';
     b.setAttribute('aria-label', 'Noticed: ' + text);
-    b.innerHTML = `<img src="${BASE}assets/note-${color}.webp?v=20261204c" alt="" width="520" height="512"><span class="txt"></span>` +
+    b.innerHTML = `<img src="${BASE}assets/note-${color}.webp?v=20261204d" alt="" width="520" height="512"><span class="txt"></span>` +
       `<svg viewBox="0 0 130 130" aria-hidden="true"><path d="M14 70 L50 108 L118 20" pathLength="1"/></svg><span class="tag"></span>`;
     b.querySelector('.txt').textContent = text;
     b.querySelector('.tag').textContent = tagFor(text);
