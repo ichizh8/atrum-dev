@@ -16,4 +16,6 @@ Route::middleware(['web'])->group(function () {
 //     Route::get('/editor', [TestPageController::class, 'editor'])->name('test-page.editor');
 // });
 
-require __DIR__.'/auth.php';
+// Starter-kit auth pages (login, register, password reset) are not used: their Livewire components do not exist.
+// The admin panel has its own sign-in. routes/auth.php is kept for reference.
+// require __DIR__.'/auth.php';
